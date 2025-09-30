@@ -1,0 +1,187 @@
+@font-face {
+    font-family: Vasco;
+    src: url(../fontes/fonte_vasco.ttf);
+}
+
+body {
+    /* border: 2px solid red; */
+    margin: 0;
+}
+
+/* HEADER */
+header {
+    background-color: #1B1E1A;
+    color: white;
+    border-bottom: 10px solid rgb(207, 255, 3);
+    padding: 30px;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-family: Vasco, sans-serif;
+    font-size: 60px;
+    text-transform: uppercase;
+    margin: 0px;
+    letter-spacing: 3px;
+    padding-left: 15px;
+}
+
+/* MENU */
+header nav {
+    /* border: 2px solid blue; */
+    text-align: right;
+}
+
+header nav ul {
+    /* border: 2px solid yellow; */
+    display: inline-block;
+    text-align: center;
+    font-size: 20px;
+}
+
+header nav ul li {
+    padding: 15px;
+    display: inline-block;
+    font-family: 'Oswald', sans-serif;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+header nav ul li a {
+    text-decoration: none;
+    padding: 5px;
+    color: white;
+    text-decoration: none;
+}
+
+header nav ul li a:hover {
+    color: rgb(207, 255, 3);
+}
+
+/*//////////////////////////////////////////////////////////////////////////////////////////////////////*/
+
+.lista-noticias {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding: 50px;
+}
+
+.card-noticia {
+    padding: 30px;
+    border-radius: 0.75rem;
+    /* box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1); */
+    width: 255px;
+    margin: 10px;
+    border-radius: 5px;
+    box-shadow: 2px 0px 3px #1B1E1A;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+.card-noticia h2 {
+    font-size: 30px;
+    font-family: 'Oswald', sans-serif;
+}
+
+.card-noticia .date {
+    font-size: 17px;
+    font-family: 'Open Sans', sans-serif;
+}
+
+.card-noticia p {
+    font-size: 18px;
+    font-family: 'Open Sans', sans-serif;
+}
+
+.botao-ler-mais {
+    text-align: center;
+}
+
+.botao-ler-mais a {
+    text-decoration: none;
+    background-color: #c8102e;
+    color: white;
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-weight: bold;
+    font-size: 18px;
+    display: inline-block;
+    font-family: 'Open Sans', sans-serif;
+}
+
+.botao-ler-mais a:hover {
+    background-color: #a20c24;
+    transform: scale(1.05);
+}
+
+.date{
+    flex-grow: 1;
+}
+
+
+/* FOOTER */
+
+footer {
+    background-color: #1B1E1A;
+    color: #fbfdfd;
+    margin: auto;
+
+    /* Também coloquei margin-top para o footer ficar afastado dos planos */
+    margin-top: 100px;
+
+    border-top: 10px solid rgb(207, 255, 3);
+    font-size: 16px;
+    font-family: 'Open Sans', sans-serif;
+
+    /* mesma coisa */
+    width: 100%;
+    float: left;
+    box-sizing: border-box;
+}
+
+.footer-caixa {
+    display: flex;
+    gap: 150px;
+    margin: 20px;
+    justify-content: center;
+}
+
+.footer-logo-e-slogan {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: center;
+    /* horizontal */
+    align-items: center;
+    /* vertical*/
+}
+
+.footer-logo-e-slogan img {
+    width: 25%;
+    padding-top: 25px;
+}
+
+.footer-links-rapidos ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links-rapidos ul li {
+    margin-bottom: 8px;
+}
+
+.footer-links-rapidos ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer-rodape {
+    text-align: center;
+    margin-top: 30px;
+    border-top: 1px solid #444;
+    padding-top: 10px;
+    color: #888;
+    padding-bottom: 5px;
+}
